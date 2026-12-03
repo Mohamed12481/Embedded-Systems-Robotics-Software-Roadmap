@@ -149,5 +149,7 @@ A comprehensive, bottom-up engineering roadmap designed to take a developer from
 - [ ] **Localization & SLAM:** Odometry fusion (`EKF`) and Simultaneous Localization and Mapping (`SLAM Toolbox`)
 - [ ] **Path Planning & Obstacle Avoidance:** Global planners (`A*`, `Dijkstra`) and local planners (`DWA` / `Nav2` stack)
 
+Project reference: [BotsTest](https://botstest.com/) has a [mapping and localization roadmap](https://botstest.com/roadmaps/build/navigation-mapping-localization/) with checks for map quality, repeated navigation runs, and route recovery.
+
 ### 5.4 Embedded-to-ROS Bridge (micro-ROS)
 - [ ] Bridging low-level real-time hardware (`STM32` / `ESP32` running FreeRTOS) with high-level compute (`Raspberry Pi` / `NVIDIA Jetson` running ROS 2) via **micro-ROS**
